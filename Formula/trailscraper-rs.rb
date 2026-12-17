@@ -1,19 +1,19 @@
 class TrailscraperRs < Formula
   desc "Get valuable information out of AWS CloudTrail (Rust port of flosell/trailscraper)"
   homepage "https://github.com/winebarrel/trailscraper-rs"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/winebarrel/trailscraper-rs/releases/download/v0.1.0/trailscraper-rs-aarch64-apple-darwin.tar.xz"
-    sha256 "b82e5080fa99f2bd47228eadd2265e0286c75d73d665067eceb247024846fa3c"
+    url "https://github.com/winebarrel/trailscraper-rs/releases/download/v0.2.0/trailscraper-rs-aarch64-apple-darwin.tar.xz"
+    sha256 "f1a207450ddc7920e7d6381cd067a2de561d4de2611263e25c77e2ee752d9475"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/winebarrel/trailscraper-rs/releases/download/v0.1.0/trailscraper-rs-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "aaf5e8530de67193ee611d88fd7b90174482f4cf47d706337a63c017d29326c3"
+      url "https://github.com/winebarrel/trailscraper-rs/releases/download/v0.2.0/trailscraper-rs-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d53d3af808d4da8024381daf342879a3b7ca0a98759b991d842f9b0d65aafc58"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/winebarrel/trailscraper-rs/releases/download/v0.1.0/trailscraper-rs-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8c58f62334e1337725eb8b53d0d200afd269c36f0802e5222e2fb3912c75706c"
+      url "https://github.com/winebarrel/trailscraper-rs/releases/download/v0.2.0/trailscraper-rs-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "527c7eadfa2ac669d2d0d4ccc2ec43c5c03d049f37cbbacdf887d717b45015d3"
     end
   end
   license "Apache-2.0"
